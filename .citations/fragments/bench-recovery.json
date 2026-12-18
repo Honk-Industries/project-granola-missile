@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252495-0001.pdf",
+      "title": "Subaru TSB 15-313-23R: 2024 Audio/Navigation & Power Amplifier Exchange Identification",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 2,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11005620-0001.pdf",
+      "title": "Subaru TSB 15-305-22R: Reprogramming Gen 4.5 Denso CP1.5 Infotainment Systems",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 3,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11010908-0001.pdf",
+      "title": "Subaru TSB 15-311-23R: FOTA Reprogramming for Denso Gen 4.5 via DCM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 4,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11013514-0001.pdf",
+      "title": "Subaru TSB 15-321-24R: Center Information Display Assembly Design Change",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 5,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11036813-0001.pdf",
+      "title": "Subaru TSB 15-341-26: CID to CCU Cord Design Change",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 6,
+      "url": "https://blog.sparktour.me/en/posts/2026/10/19/subaru-denso-qemu-kvm-simulation",
+      "title": "Sparktour: Building a Subaru DENSO Head Unit Debug Environment with QEMU/KVM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 7,
+      "url": "https://github.com/sparkcyf/subaru-denso-tools",
+      "title": "sparkcyf/subaru-denso-tools: CP1.5 simulation/debug tools",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 8,
+      "url": "https://subaruoutback.org/threads/denso-cp-1-5-software-thread-2023-2024-mys.549346",
+      "title": "SubaruOutback: Denso CP1.5 software thread (2023-2024 MY)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 9,
+      "url": "https://www.praetorian.com/blog/instrumenting-an-automotive-module-for-bench-testing",
+      "title": "Praetorian: Instrumenting an Automotive Module for Bench Testing",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 10,
+      "url": "https://www.techinsights.com/blog/deep-dive-teardown-denso-subaru-dnns091-ccu-86201an69a-automotive",
+      "title": "TechInsights: Denso Subaru DNNS091 CCU teardown summary",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 11,
+      "url": "https://fccid.io/HYQDNNS124",
+      "title": "FCC ID HYQDNNS124: Denso Cockpit Control Unit (2021 filing)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 12,
+      "url": "https://www.jdmfsm.info/Auto/Japan/Subaru/Impreza/2024/2024%20WRX%20Service%20Manual%20USDM/01%20Body%20and%20Electrical%20Wiring%20System%20-%20Wiring%20System.pdf",
+      "title": "2024 Subaru WRX Service Manual: Body & Electrical Wiring System (analogous CP1.5)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 13,
+      "url": "https://www.startmycar.com/us/subaru/crosstrek/info/fusebox/2024",
+      "title": "2024 Subaru Crosstrek fuse box diagram (AUDIO NAVI / AUDIO ACC)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 14,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11039393-0001.pdf",
+      "title": "Subaru TSB 18-247-26: Cockpit control / microphone diagnostics (i101 connector)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 15,
+      "url": "https://subaruparts.com/oem-parts/subaru-radio-86422fn64a",
+      "title": "Subaru Radio 86422FN64A parts listing (2024 Crosstrek)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 16,
+      "url": "https://reddit.com/r/subaru/comments/1old84j/infotainment_hardware_comparison_gen_4_vs_gen_5",
+      "title": "Reddit: Denso CP1/CP1.5 hardware comparison from 2026 Outback service manual",
+      "accessed": "2026-12-18"
+    }
+  ]
+}

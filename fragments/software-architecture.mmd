@@ -1,0 +1,26 @@
+flowchart TB
+  subgraph HW["Apollo Lake SoC / CCU"]
+    ABL["ABL / boot firmware"]
+  end
+  subgraph QNX["QNX Hypervisor / Neutrino 7 host (L1)"]
+    IFS["QNX IFS + QNX6 rootfs (/dev/hda6 | hda7 -> /mnt2)"]
+    HOST["QNX host drivers/services:<br/>devb-sdmmc, devc-ser*, graphics-setup,<br/>audio-setup, network-setup, ocpbridge,<br/>qnxapp, metermid, guestos"]
+    QVM["qvm (Intel VMX)"]
+  end
+  subgraph LIN["Linux guest (L2)"]
+    K["Linux 4.9.52-i915-gvt_qnx"]
+    SYS["systemd multi-user.target"]
+    HMI["Weston + Mesa -> Adobe AIR HMI<br/>ViewManager / rvc / audioapp"]
+    AUD["GENIVI AudioManager + JACK/ALSA<br/>snd-virtio-qnx"]
+    NET["eth_inter 172.16.21.3<br/>bus_proxy / TCF / Wi-Fi AP / tel"]
+    CP["carplayd + carplay_ps + iap2/ipod<br/>libipod-auth -> /dev/i2c-1 MFi chip"]
+  end
+  ABL --> IFS
+  IFS --> HOST
+  HOST --> QVM
+  QVM -->|"virtio-blk x11, virtio-net x2,<br/>virtio-audio, vgpu-gvtg,<br/>PCI passthrough"| K
+  K --> SYS
+  SYS --> HMI
+  SYS --> AUD
+  SYS --> NET
+  SYS --> CP

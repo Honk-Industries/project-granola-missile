@@ -1,0 +1,653 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252495-0001.pdf",
+      "title": "Subaru TSB 15-313-23R (2024 Audio/Navigation & Power Amplifier Exchange Identification)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 2,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11013514-0001.pdf",
+      "title": "Subaru TSB 15-321-24R: Center Information Display Assembly / Design Change",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 3,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11037920-0001.pdf",
+      "title": "Subaru TSB 15-343-26: CID to CCU Cord / Design Change",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 4,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233907-0001.pdf",
+      "title": "Subaru SIB 15-285-21R: Gen 2-4 Head Unit Identification / Product Details",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 5,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11022316-0001.pdf",
+      "title": "Subaru TSB 15-322-25R: CP1 & Gen 3.1 Head Unit Warranty Extension",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 6,
+      "url": "https://fccid.io/HYQDNNS125",
+      "title": "FCC ID HYQDNNS125: Denso Cockpit Control Unit",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 7,
+      "url": "https://fccid.io/HYQDNNS122",
+      "title": "FCC ID HYQDNNS122: Denso Cockpit Control Unit",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 8,
+      "url": "https://shwatt.com/car-audio/subaru-crosstrek/2024-2025",
+      "title": "Shwatt: 2024-2025 Subaru Crosstrek Car Audio Guide",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 9,
+      "url": "https://www.reddit.com/r/subaru/comments/1l6gmyv/radio_unit_portconnector_diagrams_needed",
+      "title": "Reddit r/subaru: radio unit port/connector diagrams (2024 Crosstrek non-nav, Denso DNNS122)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 10,
+      "url": "https://www.go-parts.com/hl-product.php?sku=594-10764-587533&make=Subaru&model=Crosstrek",
+      "title": "Go-Parts: 2024-2026 Subaru Crosstrek 11.6-inch Infotainment Display and Climate Control Panel",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 11,
+      "url": "https://www.weberbrothersauto.com/product/display-screen-1000950244-a2b164",
+      "title": "Weber Brothers Auto: 2024 Subaru Impreza RS Display Screen",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 12,
+      "url": "https://www.weberbrothersauto.com/product/display-screen-1000958798-a2a283",
+      "title": "Weber Brothers Auto: 2024 Subaru WRX Display Screen",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 13,
+      "url": "https://parts.subaruonlineparts.com/oem-parts/subaru-radio-86422fn64a",
+      "title": "Subaru Online Parts: Radio 86422FN64A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 14,
+      "url": "https://subaru.oempartsonline.com/oem-parts/subaru-dash-control-unit-86412fn451",
+      "title": "OEM Parts Online: Dash Control Unit 86412FN451",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 15,
+      "url": "https://subaru.oempartsonline.com/v-2024-subaru-crosstrek--premium--2-0l-h4-gas/body--sound-system",
+      "title": "OEM Parts Online: 2024 Crosstrek Sound System catalog",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 16,
+      "url": "https://coreautologic.com/vehicle/subaru/crosstrek/2024-2026",
+      "title": "Core Auto Logic: 2024-2027 Subaru Crosstrek OEM catalog part numbers",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 17,
+      "url": "https://www.ebay.com/sch/i.html?_nkw=86412FN450&_sacat=0&_ipg=60",
+      "title": "eBay active listings search: 86412FN450",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 18,
+      "url": "https://www.ebay.com/sch/i.html?_nkw=86412FN451&_sacat=0&_ipg=60",
+      "title": "eBay active listings search: 86412FN451",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 19,
+      "url": "https://www.ebay.com/sch/i.html?_nkw=86412FN45A&_sacat=0&_ipg=60",
+      "title": "eBay active listings search: 86412FN45A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 20,
+      "url": "https://www.ebay.com/sch/i.html?_nkw=86422FN64A&_sacat=0&_ipg=60",
+      "title": "eBay active listings search: 86422FN64A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 21,
+      "url": "https://www.ebay.com/sch/i.html?_nkw=86422FN640&_sacat=0&_ipg=60",
+      "title": "eBay active listings search: 86422FN640",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 22,
+      "url": "https://www.ebay.com/sch/i.html?_nkw=86422FN67A&_sacat=0&_ipg=60",
+      "title": "eBay active listings search: 86422FN67A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 23,
+      "url": "https://www.ebay.com/sch/i.html?_nkw=86422FN650&_sacat=0&_ipg=60",
+      "title": "eBay active listings search: 86422FN650",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 24,
+      "url": "https://www.ebay.com/itm/206391587744",
+      "title": "2024-2025 Subaru XV Crosstrek Display & Control 86412FN450 Factory OEM Part",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 25,
+      "url": "https://www.ebay.com/itm/820378384120",
+      "title": "2024 SUBARU IMPREZA RS DASH 11.6\" SCREEN DISPLAY MONITOR OEM 86412FN450 OEM AAA+",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 26,
+      "url": "https://www.ebay.com/itm/287387063297",
+      "title": "2024-2026 SUBARU CROSSTREK DASH CENTER SCREEN DISPLAY 11.6\" UNIT OEM 86412FN450",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 27,
+      "url": "https://www.ebay.com/itm/188655866928",
+      "title": "2024 Subaru Crosstrek Radio Display Screen Center Dash 86412FN450 Complete OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 28,
+      "url": "https://www.ebay.com/itm/860173553735",
+      "title": "Radio Display Screen And Control Panel Fits 24-26 CROSSTREK 86412FN450",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 29,
+      "url": "https://www.ebay.com/itm/406855113111",
+      "title": "24-26 SUBARU CROSSTREK DASH CENTER SCREEN DISPLAY 11.6\" UNIT OEM 86412FN450",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 30,
+      "url": "https://www.ebay.com/itm/960288919914",
+      "title": "2024 SUBARU IMPREZA RS DASH 11.6\" SCREEN DISPLAY MONITOR OEM 86412FN450 OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 31,
+      "url": "https://www.ebay.com/itm/318409989377",
+      "title": "2025 Subaru Forester 11.6 Infotainment Display Screen Climate Panel 86412FN451",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 32,
+      "url": "https://www.ebay.com/itm/860092218625",
+      "title": "2025 SUBARU FORESTER OEM CENTER AUDIO RADIO MULTI MEDIA DISPLAY UNIT 86412FN451",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 33,
+      "url": "https://www.ebay.com/itm/157921124143",
+      "title": "2025 SUBARU FORESTER SL FRONT CENTER DISPLAY NAVIGATION MEDIA SYSTEM 86412FN451",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 34,
+      "url": "https://www.ebay.com/itm/398411015199",
+      "title": "2025 Subaru Forester Infotainment Display 86412FN451 OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 35,
+      "url": "https://www.ebay.com/itm/960038790086",
+      "title": "25 SUBARU FORESTER SPORT AWD 2.5L INFO GPS TV SCREEN 86412FN451 OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 36,
+      "url": "https://www.ebay.com/itm/137982045938",
+      "title": "2022-2025 Subaru WRX Display Screen 86412FN451 Factory OEM Replacement",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 37,
+      "url": "https://www.ebay.com/itm/137208966994",
+      "title": "2025 Subaru Forester Display Screen 86412FN451 11.60\" Factory OEM Replacement",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 38,
+      "url": "https://www.ebay.com/itm/127759793275",
+      "title": "2024 SUBARU IMPREZA Display & Receiver 86412FN451 OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 39,
+      "url": "https://www.ebay.com/itm/116945832008",
+      "title": "2024 Subaru Crosstrek Display Screen 86412FN451 11.60\" Factory OEM Part",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 40,
+      "url": "https://www.ebay.com/itm/117562433885",
+      "title": "24 25 26 Subaru Crosstrek Radio Infotainment System 86422FN640 86412FN451 OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 41,
+      "url": "https://www.ebay.com/itm/117555856673",
+      "title": "2024 Subaru WRX Radio Navigation Media Screen Display 86412FN451 22-25",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 42,
+      "url": "https://www.ebay.com/itm/287755674658",
+      "title": "2024-2025 Subaru XV Crosstrek ~ 11.6\" Radio Display Touchscreen #86412FN451",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 43,
+      "url": "https://www.ebay.com/itm/137925941974",
+      "title": "2025 Subaru Forester Audio Radio Display Screen 11.6 with Navi pkg 86412FN451",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 44,
+      "url": "https://www.ebay.com/itm/168884778001",
+      "title": "Subaru XV Crosstrek 2024 2.0L Infotainment Display 86412FN451 2026",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 45,
+      "url": "https://www.ebay.com/itm/398362530567",
+      "title": "2024 Subaru XV Crosstrek Infotainment Display 86412FN451 OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 46,
+      "url": "https://www.ebay.com/itm/128105299380",
+      "title": "2024-2025 Subaru XV Crosstrek Display Screen 86412FN451 Factory OEM Replacement",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 47,
+      "url": "https://www.ebay.com/itm/116755177048",
+      "title": "2024 2025 Subaru Crosstrek Impreza Forester Radio Navi 86422FN650 OEM 86412FN451",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 48,
+      "url": "https://www.ebay.com/itm/128255218282",
+      "title": "2024 Subaru WRX 11.6\" Dash Info Audio Display Screen & Receiver 86412FN451 OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 49,
+      "url": "https://www.ebay.com/itm/147268885543",
+      "title": "2024 Subaru XV Crosstrek Information Display 11.6\" Screen Front OEM 86412FN451",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 50,
+      "url": "https://www.ebay.com/itm/277684959136",
+      "title": "2024 2025 2026 SUBARU IMPREZA TOUCH SCREEN 86412FN451 RADIO RECEIVER 469800-1793",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 51,
+      "url": "https://www.ebay.com/itm/168769367888",
+      "title": "2025 Subaru Forester Dash Audio Radio Display Screen 2.5L AWD 26k OEM 86412FN451",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 52,
+      "url": "https://www.ebay.com/itm/860035572971",
+      "title": "2024 Subaru Impreza Display Screen OEM -Sport- 86412FN451",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 53,
+      "url": "https://www.ebay.com/itm/407430361014",
+      "title": "86412-FN451 Screen Display And Control Panel from 2024 Impreza 12490746",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 54,
+      "url": "https://www.ebay.com/itm/226959956978",
+      "title": "2025 SUBARU FORESTER CENTER DISPLAY RADIO NAVIGATION MEDIA SCREEN 86412FN451 OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 55,
+      "url": "https://www.ebay.com/itm/940003768241",
+      "title": "2024 2025 Subaru Xv Crosstrek Audio Radio Navigation Touch Screen 86412FN45A OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 56,
+      "url": "https://www.ebay.com/itm/840158837639",
+      "title": "2024 SUBARU CROSSTREK RADIO RECEIVER DISPLAY SCREEN MONITOR OEM 86412FN45A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 57,
+      "url": "https://www.ebay.com/itm/147652498299",
+      "title": "2024 2025 Subaru Crosstrek XV Radio Information Touchscreen Display 86412FN45A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 58,
+      "url": "https://www.ebay.com/itm/406857764538",
+      "title": "✅24-25 Subaru Crosstrek Infotainment Display Screen Radio Touchscreen 86412FN45A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 59,
+      "url": "https://www.ebay.com/itm/407379660849",
+      "title": "2024-2025 SUBARU CROSSTREK 11.6 NAVIGATION DISPLAY CONTROLS 86412FN45A 1655121",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 60,
+      "url": "https://www.ebay.com/itm/168834552608",
+      "title": "2024 2025 Subaru Crosstrek Radio Information Touchscreen Display OEM 86412FN45A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 61,
+      "url": "https://www.ebay.com/itm/206725970774",
+      "title": "2025-2026 Subaru Forester SUV Multimedia Display 86412FN45A OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 62,
+      "url": "https://www.ebay.com/itm/287802020452",
+      "title": "2024 SUBARU CROSSTREK RECEIVER RADIO DISPLAY SCREEN MONITOR 86412FN45A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 63,
+      "url": "https://www.ebay.com/itm/398352360535",
+      "title": "Info-gps-tv Screen SUBARU FORESTER 26 86412FN45A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 64,
+      "url": "https://www.ebay.com/itm/157841204896",
+      "title": "2024-2025 Subaru Xv Crosstrek Display Screen & Control Panel 86412fn45a OEM #A2",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 65,
+      "url": "https://www.ebay.com/itm/358777081930",
+      "title": "2025 Subaru Crosstrek Radio Information Touchscreen Display 86412FN45A OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 66,
+      "url": "https://www.ebay.com/itm/198729877708",
+      "title": "2024-2026 Subaru XV Crosstrek Display Screen 11.6 w/ Controls 86412FN45A OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 67,
+      "url": "https://www.ebay.com/itm/357153798177",
+      "title": "2024 SUBARU CROSSTREK NAVIGATION DISPLAY SCREEN 86412FN45A OEM*MISS VOL BOTTON*",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 68,
+      "url": "https://www.ebay.com/itm/116466509130",
+      "title": "24 25 Subaru Crosstrek Impreza Radio Receiver Display  86412FN45A 86422FN64A OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 69,
+      "url": "https://www.ebay.com/itm/357932981722",
+      "title": "2024 SUBARU CROSSTREK RECEIVER RADIO DISPLAY SCREEN 86412FN45A  OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 70,
+      "url": "https://www.ebay.com/itm/860215046446",
+      "title": "2026 SUBARU FORESTER OEM 2.5L FRONT DASH NAVI RADIO TOUCHSCREEN 86412FN45A *2K*",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 71,
+      "url": "https://www.ebay.com/itm/900137004540",
+      "title": "OEM Radio Info Screen For Crosstrek 86412FN45A Display Screen",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 72,
+      "url": "https://www.ebay.com/itm/188440458191",
+      "title": "2024-2025 SUBARU XV CROSSTREK DISPLAY SCREEN-RADIO ASSY. 86412FN45A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 73,
+      "url": "https://www.ebay.com/itm/900116012827",
+      "title": "OEM Radio Info Screen For Crosstrek 86412FN45A Display Screen",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 74,
+      "url": "https://www.ebay.com/itm/168799141320",
+      "title": "2024-2025 Subaru XV Crosstrek Radio Display w/ Nav 11.6\" 86412FN45A *SCRATCHED*",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 75,
+      "url": "https://www.ebay.com/itm/327430895904",
+      "title": "2024 Subaru Crosstrek Audio Radio Receiver 86422FN64A OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 76,
+      "url": "https://www.ebay.com/itm/128243041099",
+      "title": "Audio Equipment Radio Receiver US Market ID 86422FN64A Fits 24 CROSSTREK 319730",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 77,
+      "url": "https://www.ebay.com/itm/186983921619",
+      "title": "2024 Subaru XV Crosstrek Audio Radio Receiver ID 86422FN64A OEM LKQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 78,
+      "url": "https://www.ebay.com/itm/128243041030",
+      "title": "Audio Equipment Radio Receiver US Market ID 86422FN64A Fits 24 CROSSTREK 313149",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 79,
+      "url": "https://www.ebay.com/itm/318307968459",
+      "title": "2024 Subaru XV Crosstrek Audio Radio Receiver Satellite Ready OEM 86422FN640",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 80,
+      "url": "https://www.ebay.com/itm/128243041488",
+      "title": "Audio Equipment Radio Receiver US Market ID 86422FN640 Fits 24 CROSSTREK 302839",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 81,
+      "url": "https://www.ebay.com/itm/128243040948",
+      "title": "Audio Equipment Radio Receiver US Market ID 86422FN640 Fits 24 CROSSTREK 321347",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 82,
+      "url": "https://www.ebay.com/itm/920058677969",
+      "title": "Audio Equipment Radio Receiver US Market ID 86422FN640 Fits 24 IMPREZA 13011625",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 83,
+      "url": "https://www.ebay.com/itm/147572404035",
+      "title": "2024 Subaru Crosstrek OEM Navigation Cockpit Control Unit 86422FN67A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 84,
+      "url": "https://www.ebay.com/itm/406857712048",
+      "title": "24-26 Subaru XV Crosstrek Radio Media Receiver 86422FN64A OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 85,
+      "url": "https://www.ebay.com/itm/128242998745",
+      "title": "Audio Equipment Radio Receiver US Market ID 86422FN64A Fits 24 CROSSTREK 308726]",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 86,
+      "url": "https://www.ebay.com/itm/168933614931",
+      "title": "Audio Equipment Radio Receiver US Market ID 86422FN640 Fits 24 CROSSTREK 4053428",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 87,
+      "url": "https://www.ebay.com/itm/920097699708",
+      "title": "2025 Crosstrek Stereo Radio Receiver,86422fn650 Sku#4592309",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 88,
+      "url": "https://www.ebay.com/itm/287638517902",
+      "title": "Radio Receiver OEM 25-26 SUBARU CROSSTREK 1YR Wrnty 86422FN650",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 89,
+      "url": "https://www.ebay.com/itm/820222519445",
+      "title": "Radio Receiver OEM 25-26 SUBARU CROSSTREK 1YR Wrnty 86422FN650",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 90,
+      "url": "https://www.ebay.com/itm/128243041491",
+      "title": "Audio Equipment Radio Receiver US Market ID 86422FN640 Fits 24 CROSSTREK 306481",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 91,
+      "url": "https://www.ebay.com/itm/318928772490",
+      "title": "2024 Subaru Impreza Audio Radio Receiver OEM -Sport- 86422FN640",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 92,
+      "url": "https://www.ebay.com/itm/860173528172",
+      "title": "Radio Receiver US Market ID 86422FN640 Fits 24 CROSSTREK 1954900",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 93,
+      "url": "https://www.ebay.com/itm/406998291252",
+      "title": "2024 Subaru XV Crosstrek Audio Radio Receiver w/ Navigation OEM LKQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 94,
+      "url": "https://www.ebay.com/itm/158226503713",
+      "title": "'24 SUBARU XV CROSSTREK radio receiver w/navigation OEM 1 Year Warranty!",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 95,
+      "url": "https://www.ebay.com/itm/227556831679",
+      "title": "2024 Subaru CROSSTREK Radio Receiver w/Navigation US Market",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 96,
+      "url": "https://www.ebay.com/itm/287757625586",
+      "title": "2024 Subaru Crosstrek Audio Equipment Radio Receiver With Navigation OEM 1654992",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 97,
+      "url": "https://www.ebay.com/itm/820437024826",
+      "title": "CROSSTREK 2024 Audio Equipment Radio 30511847",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 98,
+      "url": "https://www.ebay.com/itm/306376184586",
+      "title": "2024 SUBARU CROSSTREK DASH GPS NAVIGATION RADIO RECEIVER MODULE UNIT OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 99,
+      "url": "https://www.ebay.com/itm/298704166684",
+      "title": "2024-2025 SUBARU CROSSTREK CENTER DISPLAY RADIO NAVIGATION MEDIA SCREEN Like New",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 100,
+      "url": "https://www.ebay.com/itm/820193646768",
+      "title": "'25 SUBARU XV CROSSTREK radio receiver head unit w/o navigation OEM 1 Year Wnty!",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 101,
+      "url": "https://www.ebay.com/itm/960162505559",
+      "title": "'25 SUBARU XV CROSSTREK radio head unit w/o navigation OEM 1 Year Warranty!",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 102,
+      "url": "https://www.ebay.com/itm/820351544642",
+      "title": "2025 SUBARU CROSSTREK 2.0L RADIO AUDIO RECEIVER CONTROL MODULE UNIT OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 103,
+      "url": "https://www.ebay.com/itm/800462321517",
+      "title": "2025 SUBARU CROSSTREK AUDIO RADIO RECEIVER HEAD UNIT OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 104,
+      "url": "https://www.ebay.com/itm/198750848582",
+      "title": "2025 Subaru XV Crosstrek Radio Receiver w/o Navigation OEM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 105,
+      "url": "https://www.ebay.com/itm/236392063832",
+      "title": "Audio Equipment Radio Receiver US Market Fits 25 XV CROSSTREK 1629158",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 106,
+      "url": "https://www.ebay.com/itm/298547525572",
+      "title": "CROSSTREK 2025 Audio Equipment Radio 3612350",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 107,
+      "url": "https://www.ebay.com/itm/356260209465",
+      "title": "eBay item 356260209465: '24 Subaru XV Crosstrek Radio Assembly Head Unit (ended/sold)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 108,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11022319-0001.pdf",
+      "title": "Subaru TSB 15-313-23R / 2025 MY Audio/Navigation exchange component table (snippet)",
+      "accessed": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.sube.net/media/wysiwyg/landing_pages/crosstrek/2024_Crosstrek_Specifications.pdf",
+      "title": "2024 Crosstrek Product Specifications",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 2,
+      "url": "https://static.oemdtc.com/OwnerManual/MSA5B2407A.pdf",
+      "title": "2024 Crosstrek Getting Started Guide",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 3,
+      "url": "https://static.oemdtc.com/OwnerManual/MSA5M2419A.pdf",
+      "title": "2024 Crosstrek STARLINK Owner Manual",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 4,
+      "url": "https://techinfo.subaru.com/stis/doc/ownerManual/MSA5M2407A_STIS-Opt.pdf",
+      "title": "2024 Crosstrek Owner Manual",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 5,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11036803-0001.pdf",
+      "title": "TSB 15-305-22R rev 08/20/26",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 6,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11035631-0001.pdf",
+      "title": "TSB 15-311-23R rev 07/15/26",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 7,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11016206-0001.pdf",
+      "title": "TSB 15-304-22R rev 03/18/25",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 8,
+      "url": "https://blog.sparktour.me/en/posts/2026/10/19/subaru-denso-qemu-kvm-simulation",
+      "title": "Sparktour CP1.5 QEMU/KVM analysis",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 9,
+      "url": "https://github.com/sparkcyf/subaru-denso-tools",
+      "title": "subaru-denso-tools",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 10,
+      "url": "https://autoharnesshouse.com/subaru-install/tablet",
+      "title": "AutoHarnessHouse tablet radio options",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 11,
+      "url": "https://www.beatsonicusa.com/pages/subaru-wrx-crosstrek-upgrade-guide",
+      "title": "Beat-Sonic Subaru upgrade guide",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 12,
+      "url": "https://naviks.com/i-24078639-2024-2026-subaru-crosstrekstarlink11-6-screenfront-camera-trailer-camerainterface-motion-lockout-bypass.html",
+      "title": "NAViKS NK-4100 front camera interface",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 13,
+      "url": "https://fitcamx.com/collections/for-subaru/products/fitcamx-dash-cam-for-subaru-crosstrek-2024-2026",
+      "title": "Fitcamx 2024-2026 Crosstrek dashcam",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 14,
+      "url": "https://github.com/G-Two/subarulink",
+      "title": "subarulink",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 15,
+      "url": "https://autoharnesshouse.com/69018.html",
+      "title": "AutoHarnessHouse Starlink bypass plug",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 16,
+      "url": "https://www.reddit.com/r/subaru/comments/1old84j/infotainment_hardware_comparison_gen_4_vs_gen_5",
+      "title": "Reddit: CP1/CP1.5 hardware comparison from service manual",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 17,
+      "url": "https://pictures.dealer.com/benedictsubarusoa/1453703a0a0e09a722688c66ca422f79.pdf",
+      "title": "Get to Know the Center Information Display",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 18,
+      "url": "https://www.ecfr.gov/current/title-49/part-571/section-571.111",
+      "title": "49 CFR 571.111 Rear Visibility",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 19,
+      "url": "https://github.com/OBDb/Subaru-Crosstrek/blob/main/signalsets/v3/default.json",
+      "title": "OBDb Subaru Crosstrek PID set",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 20,
+      "url": "https://play.google.com/store/apps/details?id=com.activeobd.app&hl=en",
+      "title": "ActiveOBD app",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 21,
+      "url": "https://support.scantool.net/support/solutions/articles/43000714809-get-started-with-settings",
+      "title": "OBDLink Android Auto settings",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 22,
+      "url": "https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2024/MY24_CTK_Brochure.pdf",
+      "title": "2024 Crosstrek brochure",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 23,
+      "url": "https://www.subaru.com/owners/starlink/safety-security.html",
+      "title": "MySubaru Connected Services plans",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 24,
+      "url": "https://www.youtube.com/watch?v=qXVgwhs7WV8",
+      "title": "Mike Biker Canada: Factory Mode and Dealer Mode",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 25,
+      "url": "https://smartworldcompany.com/products/app2car-ai-box-for-subaru-2024-wireless-carplay-android-auto-upgrade-with-android-os",
+      "title": "App2Car WS AI Box for Subaru 2024+",
+      "accessed": "2026-12-18"
+    }
+  ]
+}

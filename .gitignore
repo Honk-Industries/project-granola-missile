@@ -1,0 +1,5 @@
+# Local-only lab data, build artifacts, firmware packages, and source archives.
+lab/
+sources/
+*.zip
+.DS_Store

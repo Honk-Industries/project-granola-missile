@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://arxiv.org/abs/2608.11469",
+      "title": "SRE-Bench: Realistic Contamination-Free RE Benchmark",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 2,
+      "url": "https://arxiv.org/html/2612.06370",
+      "title": "WiREBench: AI Agents Reverse-Engineering Black-Box Applications",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 3,
+      "url": "https://arxiv.org/html/2605.10597",
+      "title": "CrackMeBench: Binary Reverse Engineering for Agents",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 4,
+      "url": "https://arxiv.org/abs/2610.14960",
+      "title": "Humans vs. Machines: AI Agents in Software Reverse Engineering",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 5,
+      "url": "https://www.ndss-symposium.org/wp-content/uploads/bar2026-58.pdf",
+      "title": "Towards LLM-Resistant Software Protection (NDSS BAR 2026)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 6,
+      "url": "https://arxiv.org/html/2604.03750",
+      "title": "CREBench: LLMs in Cryptographic Binary Reverse Engineering",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 7,
+      "url": "https://arxiv.org/abs/2609.01185",
+      "title": "Reveree: Diagnosing LLM Reverse-Engineering Agents",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 8,
+      "url": "https://arxiv.org/html/2604.14317",
+      "title": "Challenges and Future Directions in Agentic Reverse Engineering Systems",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 9,
+      "url": "https://arxiv.org/html/2504.07574v1",
+      "title": "Malware analysis assisted by AI with R2AI",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 10,
+      "url": "https://digitalcommons.kennesaw.edu/ccerp/2025/research/6",
+      "title": "Examining GhidraMCP and Claude LLM for Reverse Engineering Malware",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 11,
+      "url": "https://github.com/pablodiazjorge/rea-lab",
+      "title": "rea-lab: preregistered Claude Code/REA benchmark",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 12,
+      "url": "https://github.com/aicodeking/leanrea",
+      "title": "leanrea: plain CLI skill vs REA",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 13,
+      "url": "https://www.sentinelone.com/labs/building-an-adversarial-consensus-engine-multi-agent-llms-for-automated-malware-analysis",
+      "title": "SentinelOne adversarial consensus multi-agent malware analysis",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 14,
+      "url": "https://www.ndss-symposium.org/ndss-paper/firmagent-leveraging-fuzzing-to-assist-llm-agents-with-iot-firmware-vulnerability-discovery",
+      "title": "FirmAgent (NDSS 2026)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 15,
+      "url": "https://arxiv.org/html/2606.24549v1",
+      "title": "FirmCure: LLM-driven firmware rehosting",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 16,
+      "url": "https://arxiv.org/abs/2607.14903",
+      "title": "FirmPilot: Evidence-Guided Multi-Agent Firmware Rehosting",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 17,
+      "url": "https://arxiv.org/html/2511.18438",
+      "title": "FirmHive: Runtime-Grown Tree-of-Agents for Firmware",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 18,
+      "url": "https://github.com/CrimsonGlory/wairz",
+      "title": "Wairz: AI-assisted firmware analysis MCP tool",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 19,
+      "url": "https://github.com/LaurieWired/GhidraMCP",
+      "title": "GhidraMCP",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 20,
+      "url": "https://hex-rays.com/blog/hex-rays-ida-mcp-server",
+      "title": "Hex-Rays official IDA MCP Server announcement",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 21,
+      "url": "https://sidekick.binary.ninja",
+      "title": "Binary Ninja Sidekick",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 22,
+      "url": "https://github.com/mrexodia/ida-pro-mcp",
+      "title": "mrexodia IDA Pro MCP",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 23,
+      "url": "https://github.com/radareorg/radare2-mcp",
+      "title": "radare2-mcp",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 24,
+      "url": "https://github.com/rizinorg/rizin-mcp",
+      "title": "rizin-mcp",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 25,
+      "url": "https://arxiv.org/html/2512.03420v1",
+      "title": "HarnessAgent: Automatic Fuzzing Harness Construction",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 26,
+      "url": "https://arxiv.org/html/2612.19864v1",
+      "title": "FidAgent: LLM-Generated Fuzz Harnesses for Autonomous Driving Stack",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 27,
+      "url": "https://arxiv.org/pdf/2605.30667",
+      "title": "Automatically Attacking Software Reverse Engineering AI Agents",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 28,
+      "url": "https://blog.sparktour.me/en/posts/2026/10/19/subaru-denso-qemu-kvm-simulation",
+      "title": "Subaru DENSO Head Unit Debug Environment with QEMU/KVM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 29,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251104-0001.pdf",
+      "title": "Subaru TSB 15-305-22R: Gen 4.5 Denso CP1.5 (2024 Crosstrek)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 30,
+      "url": "https://github.com/sgayou/subaru-starlink-research",
+      "title": "Subaru StarLink persistent root (CVE-2018-18203)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 31,
+      "url": "https://github.com/andresurena/android-head-unit-exploration",
+      "title": "Android head unit exploration done with Claude Code",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 32,
+      "url": "https://github.com/Suoliman/WindowsCE-car-mod",
+      "title": "Windows CE car mod",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 33,
+      "url": "https://github.com/MZULALI/xj-scanner",
+      "title": "xj-scanner: Jeep ECU scanner with agent skills",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 34,
+      "url": "https://github.com/JEtsKi8271/uconnect-emulator",
+      "title": "Uconnect 8.4AN emulator",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 35,
+      "url": "https://github.com/riazosama/headunit-carplay",
+      "title": "headunit-carplay",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 36,
+      "url": "https://promptandsolder.co.uk/build/a-spyware-laden-aliexpress-head-unit-in-a-2006-b-5eff",
+      "title": "Prompt & Solder: AliExpress head unit rebuild case",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 37,
+      "url": "https://www.csselectronics.com/pages/can-bus-reverse-engineering-ai-llm-claude",
+      "title": "CSS Electronics: AI CAN Bus Reverse Engineering [Claude Code]",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 38,
+      "url": "https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills",
+      "title": "CSS Electronics CAN bus reverse engineering skills",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 39,
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1ymeogt/claude_reverse_engineered_my_15yo_car_head_unit",
+      "title": "Claude reverse engineered my 15yo car head unit (Reddit)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 40,
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1ynll8u/reverse_engineering_hyundai_azera",
+      "title": "Reverse engineering Hyundai Azera (Reddit)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 41,
+      "url": "https://github.com/AIshihzong/awesome-reverse-engineer-anything/blob/main/docs/is-it-rea.md",
+      "title": "Did it really use REA? (Awesome REA audit)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 42,
+      "url": "https://github.com/AIshihzong/awesome-reverse-engineer-anything/blob/main/docs/what-is-rea.md",
+      "title": "What is REA? (Awesome REA FAQ)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 43,
+      "url": "https://arxiv.org/html/2610.37871",
+      "title": "ICall-Bench: Interprocedural Reasoning in Binary Programs",
+      "accessed": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.subaru.com/services/vehicles/windowsticker/4S4GUHF65R3766522",
+      "title": "Subaru window sticker for VIN 4S4GUHF65R3766522",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 2,
+      "url": "https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2024/MY24_CTK_Brochure.pdf",
+      "title": "2024 Subaru Crosstrek brochure",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 3,
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/4S4GUHF65R3766522?format=json",
+      "title": "NHTSA vPIC VIN decode",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 4,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252495-0001.pdf",
+      "title": "Subaru TSB 15-313-23R: 2024 Audio/Navigation exchange identification",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 5,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251104-0001.pdf",
+      "title": "Subaru TSB 15-305-22R (Feb 2024): Gen 4.5 Denso CP1.5 reprogramming",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 6,
+      "url": "https://static.oemdtc.com/NHTSA-PDFs/MC-11036803-0001.pdf",
+      "title": "Subaru TSB 15-305-22R (Aug 2026): Gen 4.5 Denso CP1.5 reprogramming",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 7,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11010908-0001.pdf",
+      "title": "Subaru TSB 15-311-23R: FOTA for Denso Gen 4.5 via DCM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 8,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11006935-0001.pdf",
+      "title": "Subaru TSB 15-320-24: 2025 Audio/Navigation exchange identification",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 9,
+      "url": "https://blog.sparktour.me/en/posts/2026/10/19/subaru-denso-qemu-kvm-simulation",
+      "title": "Sparktour: Building a Subaru DENSO head unit debug environment with QEMU/KVM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 10,
+      "url": "https://github.com/sparkcyf/subaru-denso-tools",
+      "title": "sparkcyf/subaru-denso-tools",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 11,
+      "url": "https://www.gen6firmware.com",
+      "title": "Gen6 firmware archive (Subaru CP1/CP1.5 links)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 12,
+      "url": "https://www.reddit.com/r/subaru/comments/1old84j/infotainment_hardware_comparison_gen_4_vs_gen_5",
+      "title": "Reddit: Infotainment hardware comparison Gen 4 vs Gen 5",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 13,
+      "url": "https://www.reddit.com/r/Crosstrek/comments/176db9z/head_unit_and_firmware_versions_on_2024",
+      "title": "Reddit: Head unit and firmware versions on 2024 Crosstreks",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 14,
+      "url": "https://www.reddit.com/r/subaru/wiki/radios",
+      "title": "r/subaru wiki: Subaru radio update guide",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 15,
+      "url": "https://www.subaruoutback.org/threads/2023-2025-model-year-gen-4-5-denso-cp1-5-infotainment-firmware-history-reference.550176",
+      "title": "Subaru Outback forum: CP1.5 firmware history reference",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 16,
+      "url": "https://www.subaruoutback.org/threads/denso-cp-1-5-software-thread-2023-2024-mys.549346",
+      "title": "Subaru Outback forum: Denso CP1.5 software thread",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 17,
+      "url": "https://github.com/sgayou/subaru-starlink-research",
+      "title": "sgayou/subaru-starlink-research (Harman Gen 3 CVE-2018-18203)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 18,
+      "url": "https://www.ascentforums.com/threads/2023-hidden-maintenance-menu-factory-dealership-mode.17544",
+      "title": "Ascent Forums: 2023 hidden maintenance / dealership mode",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 19,
+      "url": "https://www.subaruoutback.org/threads/dealership-mode.581026",
+      "title": "Subaru Outback forum: Dealership mode",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 20,
+      "url": "https://www.techinsights.com/blog/deep-dive-teardown-denso-subaru-dnns091-ccu-86201an69a-automotive",
+      "title": "TechInsights teardown of Denso Subaru DNNS091 CCU 86201AN69A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 21,
+      "url": "https://fccid.io/HYQDNNS125",
+      "title": "FCC ID HYQDNNS125, Denso Cockpit Control Unit",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 22,
+      "url": "https://fccid.io/HYQDNNS091",
+      "title": "FCC ID HYQDNNS091, Denso Cockpit Control Unit",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 23,
+      "url": "https://github.com/inotbarnacle/iDriveDeck",
+      "title": "inotbarnacle/iDriveDeck: custom gauges, diagnostics and tuning menus for BMW NBT Evo ID6",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 24,
+      "url": "https://github.com/nickles-lee/hkg_SCOURGE",
+      "title": "nickles-lee/hkg_SCOURGE: root and custom software for Hyundai/Kia Gen5W head units",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 25,
+      "url": "https://bishopfox.com/blog/cracking-firmware-with-claude-senior-level-skill-junior-level-autonomy",
+      "title": "Bishop Fox: Cracking firmware with Claude: senior-level skill, junior-level autonomy",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 26,
+      "url": "https://reversedwithai.com/tools/claude-code",
+      "title": "Reversed With AI: Claude Code project index",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 27,
+      "url": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success",
+      "title": "EEVblog 1784: Claude Code reverse-engineers 121GW multimeter firmware",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 28,
+      "url": "https://github.com/OrbitCurve/firmware-reverse-engineering",
+      "title": "OrbitCurve/firmware-reverse-engineering agent skills",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 29,
+      "url": "https://www.subaruoutback.org/threads/2020-outback-software-gigathread.517684",
+      "title": "Subaru Outback forum: 2020 Outback software megathread",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 30,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10238452-0001.pdf",
+      "title": "Subaru TSB 14-28-21R: New software reprogramming procedures / SSM5-R",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 31,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11013517-0001.pdf",
+      "title": "Subaru service program: Cockpit Control Unit software update (2025 Legacy/Outback)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 32,
+      "url": "https://static.nhtsa.gov/odi/rcl/2020/RCRIT-20V766-0444.pdf",
+      "title": "NHTSA recall WRH-20: 2020 Subaru Outback/Legacy infotainment",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 33,
+      "url": "https://github.com/EEVblog/121GW-Multimeter-Firmware-RE",
+      "title": "EEVblog/121GW-Multimeter-Firmware-RE",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 34,
+      "url": "https://circuitdigest.com/news/eevblog-had-claude-code-rebuild-his-121gw-multimeter-firmware-in-c-overnight-and-it-works",
+      "title": "CircuitDigest: EEVblog Claude Code rebuilds 121GW firmware in C overnight",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 35,
+      "url": "https://parts.subaruonlineparts.com/oem-parts/subaru-radio-86422fn64a",
+      "title": "Subaru Online Parts: 86422FN64A CCU Assembly",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 36,
+      "url": "https://www.denso.com/global/en/opensource/svss/subaru",
+      "title": "DENSO: SUBARU Free/Open Source Software Website",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 37,
+      "url": "https://static.oemdtc.com/OwnerManual/MSA5M2419A.pdf",
+      "title": "2024 Subaru Crosstrek STARLINK owner manual MSA5M2419A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 38,
+      "url": "https://fccid.io/HYQDNNS122",
+      "title": "FCC ID HYQDNNS122: Denso Cockpit Control Unit",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 39,
+      "url": "https://fccid.io/HYQDNNS127",
+      "title": "FCC ID HYQDNNS127: Denso Cockpit Control Unit",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 40,
+      "url": "https://www.denso.com/global/en/newsroom/news/2019/20190911-g01",
+      "title": "DENSO and BlackBerry: Harmony Core QNX Hypervisor digital cockpit, first shipped in Subaru",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 41,
+      "url": "https://www.reddit.com/r/subaru/comments/1ou6zms/hacking_infotainment_system",
+      "title": "Reddit r/subaru: Hacking infotainment system (2024+ jailbreak inquiry)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 42,
+      "url": "https://www.autoharnesshouse.com/store/AHH-7587",
+      "title": "AutoHarnessHouse AHH-7587: 38-pin Subaru 2022+ jumper and pinout",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 43,
+      "url": "https://www.autoharnesshouse.com/subaru-install/tablet",
+      "title": "AutoHarnessHouse: replacing tablet-style Subaru radios, HVAC integration",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 44,
+      "url": "https://obd4.com/tools/denso-dst-i",
+      "title": "OBD4: DENSO DST-i diagnostic interface cost and SSM details",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 45,
+      "url": "https://adasdepot.com/blog/subaru-ssm3-ssm4-ssm5",
+      "title": "ADAS Depot: Subaru SSM3, SSM4, SSM5 shop owner guide",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 46,
+      "url": "https://www.sube.net/media/wysiwyg/landing_pages/crosstrek/2024_Crosstrek_Specifications.pdf",
+      "title": "2024 Crosstrek Product Specifications (Subaru, revised 3/14/2023)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 47,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11013514-0001.pdf",
+      "title": "Subaru TSB 15-321-24R: Center Information Display assembly design change",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 48,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10246129-0001.pdf",
+      "title": "Subaru TSB 15-315-23: Telematics DCM product improvement reprogramming",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 49,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233907-0001.pdf",
+      "title": "Subaru TSB 15-285-21R: Gen 2-4 head unit identification",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 50,
+      "url": "https://www.automotivelinux.org/announcements/subaru-outback",
+      "title": "Automotive Grade Linux: Subaru adopts AGL for 2020 Outback and Legacy infotainment",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 51,
+      "url": "https://www.denso.com/global/en/newsroom/news/2017/20171214-g01",
+      "title": "DENSO and BlackBerry partner on QNX Hypervisor HMI platform",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 52,
+      "url": "https://media.subaru.com/pressrelease/2014/1/subaru-announces-pricing-all-new-2024-crosstrek-compact",
+      "title": "Subaru press release: 2024 Crosstrek pricing and 11.6-inch system",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 53,
+      "url": "https://media.subaru.com/pressrelease/2013/1/subaru-debuts-all-new-2024-crosstrek-compact-suv",
+      "title": "Subaru press release: 2024 Crosstrek debut",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 54,
+      "url": "https://www.intel.com/content/www/us/en/products/platforms/details/apollo-lake.html",
+      "title": "Intel Apollo Lake platform overview",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 55,
+      "url": "https://techinsights.com/ko/node/33138",
+      "title": "TechInsights: Denso Subaru Legacy/Outback CID 86213AN65A teardown",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 56,
+      "url": "https://www.subaru.com/services/vehicles/pdf/trimComparison/2024/CTK",
+      "title": "2024 Subaru Crosstrek trim comparison",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 57,
+      "url": "https://www.subaruparts.com/v-2024-subaru-crosstrek--wilderness--2-5l-h4-gas/body--sound-system",
+      "title": "SubaruParts.com: 2024 Crosstrek sound system parts",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 58,
+      "url": "https://www.denso.com/global/en/opensource/ivi/subaru",
+      "title": "DENSO: SUBARU Open Source Software Website (source code and license links, 2020-2026)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 59,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11036813-0001.pdf",
+      "title": "Subaru TSB 15-341-26: CID to CCU cord design change",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 60,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11039393-0001.pdf",
+      "title": "Subaru TSB 18-247-26: cockpit control and microphone diagnostics",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 61,
+      "url": "https://www.praetorian.com/blog/instrumenting-an-automotive-module-for-bench-testing",
+      "title": "Praetorian: Instrumenting an automotive module for bench testing",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 62,
+      "url": "https://www.jdmfsm.info/Auto/Japan/Subaru/Impreza/2024/2024%20WRX%20Service%20Manual%20USDM/01%20Body%20and%20Electrical%20Wiring%20System%20-%20Wiring%20System.pdf",
+      "title": "2024 Subaru WRX service manual: body and electrical wiring system",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 63,
+      "url": "https://www.startmycar.com/us/subaru/crosstrek/info/fusebox/2024",
+      "title": "2024 Subaru Crosstrek fuse box diagram",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 64,
+      "url": "https://daplab.cs.columbia.edu/benchmarks/sre-bench",
+      "title": "SRE-Bench: realistic agentic reverse engineering benchmark",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 65,
+      "url": "https://arxiv.org/html/2612.06370",
+      "title": "WiREBench: evaluating AI agents on black-box application reverse engineering",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 66,
+      "url": "https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills",
+      "title": "CSS Electronics: Claude Code skills for CAN bus reverse engineering",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 67,
+      "url": "https://netsec.ccert.edu.cn/chs/publications/ndss26-firmagent",
+      "title": "FirmAgent: fuzzing-assisted LLM agents for IoT firmware vulnerability discovery",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 68,
+      "url": "https://github.com/lvalen91/gminfo_resources",
+      "title": "gminfo_resources: GM Info 3.7 platform research corpus",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 69,
+      "url": "https://www.denso.com/global/en/opensource/ivi/toyota/navi_2022model",
+      "title": "DENSO: TOYOTA Multimedia 2022+ open-source page",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 70,
+      "url": "https://www.thezdi.com/blog/2024/11/7/multiple-vulnerabilities-in-the-mazda-in-vehicle-infotainment-ivi-system",
+      "title": "ZDI: multiple vulnerabilities in Mazda in-vehicle infotainment",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 71,
+      "url": "https://keenlab.tencent.com/en/2020/03/30/Tencent-Keen-Security-Lab-Experimental-Security-Assessment-on-Lexus-Cars",
+      "title": "Tencent Keen Security Lab: Lexus car security assessment",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 72,
+      "url": "https://www.ecfr.gov/current/title-37/section-201.40",
+      "title": "37 CFR 201.40: DMCA anti-circumvention exemptions",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 73,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252489-0001.pdf",
+      "title": "Subaru TSB 15-195-16R: STARLINK DCM diagnosis and repair",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 74,
+      "url": "https://static.oemdtc.com/OwnerManual/MSA5M2407A.pdf",
+      "title": "2024 Subaru Crosstrek Owner Manual MSA5M2407A",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 75,
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.111",
+      "title": "49 CFR 571.111: FMVSS No. 111 rear visibility",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 76,
+      "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2024_war_and_maint_041723.pdf",
+      "title": "2024 Subaru Warranty and Maintenance Booklet",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 77,
+      "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-09/cybersecurity-best-practices-safety-modern-vehicles-2022-tag.pdf",
+      "title": "NHTSA: Cybersecurity Best Practices for the Safety of Modern Vehicles (2022)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 78,
+      "url": "https://issuehunt.io/programs",
+      "title": "IssueHunt programs: Subaru vulnerability disclosure listing",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 79,
+      "url": "https://static.oemdtc.com/OwnerManual/MSA5B2407A.pdf",
+      "title": "2024 Subaru Crosstrek Getting Started Guide",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 80,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11016206-0001.pdf",
+      "title": "Subaru TSB 15-304-22R: Diagnostics Recorder",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 81,
+      "url": "https://pictures.dealer.com/benedictsubarusoa/1453703a0a0e09a722688c66ca422f79.pdf",
+      "title": "Get to Know the Center Information Display (Subaru dealer guide)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 82,
+      "url": "https://github.com/OBDb/Subaru-Crosstrek/blob/main/signalsets/v3/default.json",
+      "title": "OBDb Subaru Crosstrek PID set",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 83,
+      "url": "https://www.renesas.com/en/about/newsroom/renesas-innovative-automotive-chips-drive-next-generation-multimedia-system-toyota-lexus",
+      "title": "Renesas: R-Car H3/M3 adopted for Toyota/Lexus next-generation multimedia",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 84,
+      "url": "https://www.ebay.com/itm/206391587744",
+      "title": "eBay: used 2024-2025 Crosstrek display 86412FN450, $137.50",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 85,
+      "url": "https://www.ebay.com/itm/960038790086",
+      "title": "eBay: used 2025 Forester display 86412FN451, $125.00",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 86,
+      "url": "https://www.ebay.com/itm/327430895904",
+      "title": "eBay: used 2024 Crosstrek radio receiver 86422FN64A, $60.00",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 87,
+      "url": "https://www.ebay.com/itm/186983921619",
+      "title": "eBay: used 2024 Crosstrek radio receiver 86422FN64A, $167.50",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 88,
+      "url": "https://www.reddit.com/r/subaru/comments/1l6gmyv/radio_unit_portconnector_diagrams_needed",
+      "title": "Reddit: 2024 Crosstrek non-nav radio unit Denso DNNS122 and connector diagrams",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 89,
+      "url": "https://github.com/CassieFox23/entune3-headunits",
+      "title": "CassieFox23/entune3-headunits: Toyota Entune 3.0 and Denso CCU analysis",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 90,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10179384-0001.pdf",
+      "title": "Subaru TSB 15-261-20R: non-recoverable CCU failure after incomplete software update",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 91,
+      "url": "https://www.ndss-symposium.org/wp-content/uploads/bar2026-58.pdf",
+      "title": "NDSS BAR 2026: LLM-resistant software protection and agent failure patterns in CTF reverse engineering",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 92,
+      "url": "https://www.ndss-symposium.org/ndss-paper/firmagent-leveraging-fuzzing-to-assist-llm-agents-with-iot-firmware-vulnerability-discovery",
+      "title": "FirmAgent: fuzzing-assisted LLM agents for IoT firmware vulnerability discovery (NDSS 2026)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 93,
+      "url": "https://web.archive.org/web/20261218154031id_/https://www.denso.com/global/en/-/media/Global/opensource/ivi/subaru/files/2023_rev/Source-Code_CCU_2023.zip?rev=d2077e7878e04a0ba5e045938c6e6796&hash=7A33094769711E01736C2EBF62B59EEE1B6A5859",
+      "title": "Internet Archive capture of Denso SUBARU Multimedia 2023+ CCU source ZIP",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 94,
+      "url": "https://web.archive.org/web/20261213135542id_/https://www.denso.com/global/en/-/media/Global/opensource/ivi/subaru/files/2023_rev/License-Information_CCU_2023.zip?rev=9a0837be45104d6a8d36ad9cafc4f137&hash=641F64FDAF4551EB9F0E92450EF1E3AC6D993322",
+      "title": "Internet Archive capture of Denso SUBARU Multimedia 2023+ CCU license ZIP",
+      "accessed": "2026-12-18"
+    }
+  ]
+}

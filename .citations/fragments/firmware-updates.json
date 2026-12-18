@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11036803-0001.pdf",
+      "title": "NHTSA MC-11036803-0001: Subaru TSB 15-305-22R rev 08/20/26 (Gen 4.5 Denso CP1.5 reprogramming)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 2,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11005620-0001.pdf",
+      "title": "NHTSA MC-11005620-0001: Subaru TSB 15-305-22R rev 07/18/24",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 3,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11013519-0001.pdf",
+      "title": "NHTSA MC-11013519-0001: Subaru TSB 15-305-22R rev 01/17/25",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 4,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11010908-0001.pdf",
+      "title": "NHTSA MC-11010908-0001: Subaru TSB 15-311-23R FOTA via DCM rev 11/07/24",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 5,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11035631-0001.pdf",
+      "title": "NHTSA MC-11035631-0001: Subaru TSB 15-311-23R rev 07/15/26",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 6,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11013517-0001.pdf",
+      "title": "NHTSA MC-11013517-0001: Subaru Cockpit Control Unit Software Update (2025 Legacy/Outback, WRC-24)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 7,
+      "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233899-0001.pdf",
+      "title": "NHTSA MC-10233899-0001: Subaru TSB 15-268-20R USB Map Data Update Procedure Denso Gen 4",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 8,
+      "url": "https://www.denso.com/global/en/opensource/ivi/subaru",
+      "title": "DENSO: SUBARU Open Source Software Website",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 9,
+      "url": "https://www.denso.com/global/en/-/media/Global/opensource/ivi/subaru/files/2023_rev/Source-Code_CCU_2023.zip?rev=d2077e7878e04a0ba5e045938c6e6796&hash=7A33094769711E01736C2EBF62B59EEE1B6A5859",
+      "title": "DENSO: Source-Code_CCU_2023.zip (SUBARU Multimedia 2023 Model or later)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 10,
+      "url": "https://www.denso.com/global/en/-/media/Global/opensource/ivi/subaru/files/2023_rev/License-Information_CCU_2023.zip?rev=9a0837be45104d6a8d36ad9cafc4f137&hash=641F64FDAF4551EB9F0E92450EF1E3AC6D993322",
+      "title": "DENSO: License-Information_CCU_2023.zip (via Internet Archive copy)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 11,
+      "url": "https://linuxfoundation.org/en/press-release/subaru-adopts-agl-software-for-infotainment-on-new-2020-subaru-outback-and-subaru-legacy",
+      "title": "Linux Foundation: Subaru Adopts AGL Software for Infotainment on New 2020 Subaru Outback and Subaru Legacy",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 12,
+      "url": "https://blog.sparktour.me/en/posts/2026/10/19/subaru-denso-qemu-kvm-simulation",
+      "title": "Sparktour blog: From bzImage to Nested VMs: Building a Subaru DENSO Head Unit Debug Environment with QEMU/KVM",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 13,
+      "url": "https://github.com/sparkcyf/subaru-denso-tools",
+      "title": "GitHub: sparkcyf/subaru-denso-tools",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 14,
+      "url": "https://subaru.oemdtc.com/6395/2024-subaru-crosstrek-starlink",
+      "title": "2024 Subaru Crosstrek STARLINK Owner's Manual (MSA5M2419A) text mirror",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 15,
+      "url": "https://static.oemdtc.com/OwnerManual/MSA5B2407A.pdf",
+      "title": "2024 Subaru Crosstrek Getting Started Guide (MSA5B2407A)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 16,
+      "url": "https://www.subaru.com/owners/vehicle-resources/navigation-map-update.html",
+      "title": "Subaru: Vehicle Navigation Map Updates",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 17,
+      "url": "https://www.gen6firmware.com",
+      "title": "Gen6 Firmware page (Subaru Outback firmware index)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 18,
+      "url": "https://drive.google.com/drive/folders/1934DeFCbt_HCfl5JaINI8qkyyYCvcT8G",
+      "title": "Google Drive: June 2024 CP1.5 update folder (FM1WxM073-980.zip)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 19,
+      "url": "https://www.toyota.com/firmware-updates/subaru/us/en/home",
+      "title": "Toyota: Subaru Software Updates portal (Subaru EV multimedia)",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 20,
+      "url": "https://www.reddit.com/r/Crosstrek/comments/176db9z/head_unit_and_firmware_versions_on_2024",
+      "title": "Reddit r/Crosstrek: Head Unit and Firmware versions on 2024 Crosstreks with 11.6\" Infotainment",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 21,
+      "url": "https://www.linkedin.com/company/adit-jv",
+      "title": "LinkedIn: ADIT - Advanced Driver Information Technology",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 22,
+      "url": "https://whichtrim.com/bulletins/subaru/wrl-23r",
+      "title": "WhichTrim: Subaru bulletin WRL-23R (2024 Crosstrek/Impreza recall)",
+      "accessed": "2026-12-18"
+    }
+  ]
+}
