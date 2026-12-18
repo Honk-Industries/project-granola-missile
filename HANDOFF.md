@@ -107,7 +107,7 @@ Prioritize non-multimedia platform work before adding more audio demos.
 - AudioManager CAPI/D-Bus wrappers not validated; CommonAPI absent.
 - `carplayd` fresh-connection concurrency resets remain (95.2% at 5 clients, 90.6% at 10); persistent RTSP transport untested.
 - No hardware purchased; no CCU/CID/cord bench, CAN, DCM, display, camera, or audio hardware.
-- Project docs are mirrored in private repo `Honk-Industries/project-granola-missile`; `lab/` and `sources/` remain local only.
+- Project docs are mirrored in public repo `Honk-Industries/project-granola-missile`; `lab/` and `sources/` remain local only.
 
 ## Key files
 
